@@ -1,0 +1,25 @@
+{
+	"comment": "Invented product list in the shape of a fund provider's screener (test data only).",
+	"data": {
+		"tableData": {
+			"columns": [
+				{ "name": "isin" },
+				{ "name": "productPageUrl" },
+				{ "name": "localExchangeTicker" }
+			],
+			"data": []
+		}
+	},
+	"111111": {
+		"isin": "IE000EXAMPL1",
+		"fundName": "iShares Beispiel World UCITS ETF",
+		"productPageUrl": "/de/privatanleger/de/produkte/111111/ishares-beispiel-world-ucits-etf",
+		"localExchangeTicker": "BSPW"
+	},
+	"222222": {
+		"isin": "IE000EXAMPL2",
+		"fundName": "iShares Beispiel USA UCITS ETF",
+		"productPageUrl": "/de/privatanleger/de/produkte/222222/ishares-beispiel-usa-ucits-etf",
+		"localExchangeTicker": "BSPU"
+	}
+}

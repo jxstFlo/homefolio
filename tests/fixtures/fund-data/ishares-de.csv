@@ -1,0 +1,13 @@
+﻿Beispiel-ETF (erfunden) – Testdatei, keine echten Daten
+Fondsposition per,"03.Dez.2026"
+Ausstehende Anteile,"1.000.000,00"
+ 
+Emittententicker,Name,ISIN,Sektor,Anlageklasse,Marktwert,Gewichtung (%),Nominalwert,Nominale,Kurs,Standort,Börse,Marktwährung
+"ALPH","ALPHA SOFTWARE INC","US00ALPHA004","IT","Aktien","3.920.000,00","39,20","3.920.000,00","10.000,00","392,00","Vereinigte Staaten","Beispielbörse","USD"
+"BETA","BETA BANK AG","DE0000BETA05","Financials","Aktien","1.960.000,00","19,60","1.960.000,00","20.000,00","98,00","Deutschland","Beispielbörse","EUR"
+"GAMA","GAMMA PHARMA PLC","GB000GAMMA06","Gesundheitsversorgung","Aktien","1.470.000,00","14,70","1.470.000,00","30.000,00","49,00","Vereinigtes Königreich","Beispielbörse","GBP"
+"DELT","DELTA MOTORS KK","JP000DELTA07","Zyklische Konsumgüter","Aktien","1.470.000,00","14,70","1.470.000,00","40.000,00","36,75","Japan","Beispielbörse","JPY"
+"EPSI","EPSILON ENERGY CORP","CA00EPSILO08","Energie","Aktien","980.000,00","9,80","980.000,00","50.000,00","19,60","Kanada","Beispielbörse","CAD"
+"EUR","EUR CASH","","Cash und/oder Derivate","Cash","200.000,00","2,00","200.000,00","200.000,00","100,00","Deutschland","-","EUR"
+ 
+"Die Angaben dienen nur zum Testen der App und beschreiben keinen echten Fonds."

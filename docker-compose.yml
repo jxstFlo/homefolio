@@ -1,0 +1,43 @@
+# Builds the image from this folder and starts the app.
+#
+#   docker compose up -d --build     build and start, also after an update
+#   docker compose down              stop, the data stays
+#
+# Address and port belong in the file .env (template: .env.example). Without it the app runs on
+# http://localhost:3000.
+#
+# The database and the backups live in the volumes homefolio_data and homefolio_backups. Do not
+# rename the project or the volumes later: the app would start empty.
+name: homefolio
+
+services:
+  app:
+    build:
+      context: .
+      # every update also fetches the current base image (security fixes for Node and Debian)
+      pull: true
+      args:
+        APP_VERSION: 1.0.0
+    restart: unless-stopped
+    # the start script needs root rights only to hand the folders to the "node" user; it never gets
+    # more than these, and the app itself runs without any
+    cap_drop: [ALL]
+    cap_add: [CHOWN, DAC_OVERRIDE, SETGID, SETUID]
+    security_opt: ['no-new-privileges:true']
+    environment:
+      ORIGIN: ${ORIGIN:-http://localhost:${HOMEFOLIO_PORT:-3000}}
+    ports:
+      # only reachable from this machine itself; put HTTPS in front of it for other devices
+      - '127.0.0.1:${HOMEFOLIO_PORT:-3000}:3000'
+    volumes:
+      - data:/data
+      - backups:/backups
+    logging:
+      driver: json-file
+      options:
+        max-size: '10m'
+        max-file: '3'
+
+volumes:
+  data:
+  backups:

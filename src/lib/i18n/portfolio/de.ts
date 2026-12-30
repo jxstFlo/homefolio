@@ -1,0 +1,51 @@
+export const de = {
+	// Overview of the portfolio
+	createSavingsPlan: 'Sparplan anlegen',
+	firstDepot: 'Leg zuerst ein Depot oder Wallet an',
+	firstDepotHint:
+		'Ein Depot ist ein Konto mit der Kontoart „Depot“ – zum Beispiel bei deinem Broker. Für Bitcoin & Co. gibt es die Kontoart „Krypto-Wallet“. Danach erfasst du Käufe und Verkäufe.',
+	addDepot: 'Depot anlegen',
+	addWallet: 'Krypto-Wallet anlegen',
+	firstSecurity: 'Leg dein erstes Wertpapier an',
+	firstSecurityHint:
+		'Trag Name und ISIN ein – zum Beispiel deinen ETF. Danach erfasst du Käufe, Verkäufe und Dividenden.',
+	value: 'Wert des Depots',
+	sincePurchase: 'seit Kauf',
+	worth: 'Wert',
+	curve: 'Verlauf von Wert und investiertem Betrag',
+	positions: 'Positionen',
+	noPrice: 'kein Kurs',
+	noPositions: 'Noch keine Positionen. Erfasse deinen ersten Kauf mit dem +.',
+	income: 'Erträge',
+	inTotal: 'insgesamt',
+	realized: 'Realisiert',
+	fromSales: 'aus Verkäufen',
+	cashAccount: 'Verrechnungskonto',
+	more: 'Mehr zum Depot',
+	analysisHint: 'Rendite und Aufteilung',
+	rebalancingHint: 'Deine Wunschaufteilung',
+	saleHint: 'Was bleibt nach Steuer?',
+
+	// Analysis
+	byKind: 'Nach Art',
+	byDepot: 'Nach Depot',
+	nothingYet: 'Noch nichts zu analysieren',
+	nothingYetHint: 'Sobald du Käufe erfasst hast, siehst du hier, wie sich dein Depot entwickelt.',
+	performance: 'Wertentwicklung',
+	performanceHint:
+		'Zeitgewichtet: wie gut die Wertpapiere liefen – unabhängig davon, wann du gekauft hast. Zinsfuß: wie sich dein Geld verzinst hat – mit deinen Kaufzeitpunkten, ab einem Jahr. Einzahlungen sind kein Gewinn, Depotgebühren zählen als Kosten.',
+	returnTimeWeighted: 'Rendite (zeitgewichtet)',
+	internalRate: 'Interner Zinsfuß p. a.',
+	gainInPeriod: 'Gewinn/Verlust im Zeitraum',
+	valueToday: 'Wert heute',
+	perSecurity: 'Je Wertpapier',
+	return: 'Rendite',
+	irr: 'IZF',
+	dividends12: 'Dividenden der letzten 12 Monate',
+	noDividends12: 'In den letzten 12 Monaten gab es keine Dividenden.',
+	incomePerYear: 'Erträge pro Jahr',
+	noIncome: 'Noch keine Dividenden oder Verkäufe.',
+	realizedSmall: 'realisiert',
+	split: 'Verteilung',
+	insightsHint: 'Regionen, Länder und Sektoren, auch in deinen ETFs'
+};

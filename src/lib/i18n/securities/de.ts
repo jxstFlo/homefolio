@@ -1,0 +1,92 @@
+export const de = {
+	examples: {
+		regions: 'Nordamerika 70, Europa 20, Pazifik 10',
+		countries: 'USA 70, Japan 6, Sonstige 24',
+		sectors: 'IT 25, Finanzen 15, Sonstige 60',
+		currencies: 'USD 70, EUR 15, Sonstige 15',
+		assetClasses: 'Aktien 100'
+	},
+	automatic: 'Automatisch',
+	automaticAs: (name: string) => `Automatisch (${name})`,
+	indexChosen: (index: string) => `Index: ${index} (von dir gewählt)`,
+	indexFound: (index: string) => `Index: ${index} (erkannt am Namen bzw. an der ISIN)`,
+	globalBonds: 'Global Aggregate (Anleihen)',
+
+	// Form
+	decimals0: '0 (nur ganze Stück)',
+	decimals6: '6 (Aktien, ETFs)',
+	decimals8: '8 (Bitcoin)',
+	decimals18: '18 (Ethereum & Co.)',
+	decimalsAuto: 'Automatisch (Aktien 6, Krypto 8)',
+	taxClassHint:
+		'Davon hängt ab, wie viel steuerfrei bleibt. Welche Art dein Fonds hat, steht im Prospekt oder bei deiner Bank unter „Teilfreistellung“.',
+	taxClass: 'Steuerart',
+	taxFree: (percent: string | number) => `${percent} % steuerfrei`,
+	decimalsHint:
+		'Wie genau du die Menge eingeben kannst. Bitcoin hat 8 Nachkommastellen, Ethereum & Co. bis 18.',
+	decimals: 'Nachkommastellen',
+	tickerHint: 'Ticker: für den Kursabruf. Bleibt er leer, sucht die App ihn über die ISIN.',
+	priceCurrency: 'Währung der Kurse',
+	fetchDaily: 'Kurse täglich automatisch abrufen',
+
+	// Pages
+	empty: 'Noch keine Wertpapiere',
+	emptyHint: 'Leg zuerst an, was du besitzt oder kaufen möchtest – Name und ISIN genügen.',
+	isinLength: 'Eine ISIN hat 12 Zeichen, z. B. IE00B4L5Y983.',
+	currencyCode: 'Währung mit drei Buchstaben, z. B. EUR.',
+	decimalsRange: '0 bis 18 Nachkommastellen.',
+	pricePositive: 'Der Kurs muss größer als 0 sein.',
+	fetchOff: 'Der Kursabruf ist in den Einstellungen abgeschaltet.',
+	nothingDelivered: 'Die Quelle hat keine Kurse geliefert.',
+	fetchFailed: (reason: string | number) =>
+		`Der Abruf hat nicht geklappt: ${reason}. Du kannst den Kurs von Hand eintragen.`,
+	unknownIndex: 'Unbekannter Index.',
+	fundFailed: (reason: string | number) =>
+		`Das hat nicht geklappt: ${reason}. Der letzte Stand bleibt.`,
+	noProvider: (details: string | number) =>
+		`Für diesen ETF gibt es keinen passenden Anbieter (${details}).`,
+	priceDeleted: 'Kurs gelöscht',
+	fetchNow: 'Kurse jetzt abrufen',
+	calculateSale: 'Verkauf durchrechnen',
+	editDetails: 'Angaben bearbeiten',
+	editSplit: 'Aufteilung bearbeiten',
+	delete: 'Wertpapier löschen',
+	valueAndPrice: 'Wert und Kurs',
+	atCost: 'zum Einstandspreis, noch kein Kurs',
+	priceCurve: (name: string | number) => `Kursverlauf von ${name} mit Käufen und Verkäufen`,
+	noPriceHint:
+		'Noch kein Kurs vorhanden. Trag einen ein oder ruf die Kurse ab. Ohne Kurs rechnet die App mit deinem Einstandspreis.',
+	position: 'Position',
+	unitsAfter: ' Stück',
+	prices: 'Kurse',
+	swipeHint: 'Nach links wischen zum Löschen.',
+	fetching: 'Wird abgerufen …',
+	byHand: 'von Hand',
+	composition: 'Zusammensetzung',
+	noDataYet: 'Dafür gibt es noch keine Daten.',
+	noDataHint: 'Trag sie unter „Aufteilung bearbeiten“ ein.',
+	oldData: 'Diese Daten sind älter als drei Monate.',
+	noIndex: 'Kein Index zugeordnet – wähle ihn unter „Aufteilung bearbeiten“.',
+	dataFrom: (provider: string | number) => `Daten von ${provider}`,
+	asOf: (day: string) => `Stand ${day}`,
+	notLoaded: 'Noch nicht geladen',
+	lastFailed: 'Letzter Abruf fehlgeschlagen',
+	loading: 'Wird geladen …',
+	loadNow: 'Zusammensetzung jetzt laden',
+	largest: 'Größte Positionen im ETF',
+	priceIn: (currency: string | number) => `Kurs in ${currency}`,
+	savePrice: 'Kurs speichern',
+	details: 'Angaben',
+	split: 'Aufteilung',
+	splitHint:
+		'Ohne eigene Angaben nutzt die App die Daten des Fondsanbieters (falls eingeschaltet) oder die mitgelieferten Daten dieses Index.',
+	index: 'Index',
+	noneOwn: 'Keiner (eigene Angaben)',
+	ownEntries: 'Eigene Angaben',
+	ownHint:
+		'Freiwillig, z. B. aus dem Factsheet deines ETFs. Name und Prozent, mit Komma getrennt; zusammen 100 %. Eigene Angaben haben immer Vorrang.',
+	saveSplit: 'Aufteilung speichern',
+	deleteAsk: 'Wertpapier löschen?',
+	deleteHint: 'Das geht nur, wenn es keine Transaktionen dazu gibt.',
+	new: 'Neues Wertpapier'
+};

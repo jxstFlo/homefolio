@@ -1,0 +1,137 @@
+import { plural } from '../texts.ts';
+import type { de } from './de.ts';
+
+export const en: typeof de = {
+	// Offline queue (OutboxBanner.svelte)
+	sending: 'Sending …',
+	sendNow: 'Send now',
+	notBooked: (error: string | number) => `· not booked: ${error}`,
+	discardWaiting: (label: string | number) => `Discard waiting transaction ${label}`,
+
+	// Rows of the lists
+	dueOn: (date: string) => `Due on ${date}`,
+	planned: 'Planned',
+	notBookedYet: 'Not booked yet',
+	upcoming: 'Upcoming transactions',
+	upcomingUntil: (count: string | number, day: string) => `${count} until ${day}`,
+	countNotBookedYet: (count: string | number) => `${count} not booked yet`,
+	balance: 'balance',
+	available: 'available',
+	savingsPlanOf: (name: string | number) => `Savings plan ${name}`,
+	cardSettlement: (card: string | number) => `Credit card bill ${card}`,
+
+	// Form (TransactionForm.svelte)
+	splitNeedsConnection: 'Split transactions can only be saved with a connection.',
+	otherTarget: 'Please choose a different target account.',
+	notStored: 'The transaction could not be stored on this device.',
+	storedOffline: 'Saved offline. The transaction is sent as soon as you are online again.',
+	savedOffline: 'Saved offline',
+	storedUnreachable: 'Server not reachable. The transaction is waiting on this device.',
+	savedNextOne: 'Saved. Ready for the next transaction',
+	refused: 'The transaction was refused.',
+	lastNotSaved: (reason: string | number) => `Last transaction not saved: ${reason}`,
+	repeat: 'Repeat',
+	chooseCategory: 'Choose category',
+	payer: 'Payer',
+	title: 'Description',
+	payee: 'Payee',
+	takeLastAmount: (amount: string) => `Use last amount ${amount}`,
+	tags: 'Tags',
+	removeTag: (tag: string | number) => `Remove tag ${tag}`,
+	addTag: '+ Tag',
+	part: (number: string | number) => `Part ${number}`,
+	removePart: (number: string | number) => `Remove part ${number}`,
+	amountOfPart: (number: string | number) => `Amount of part ${number}`,
+	addPart: 'Add part',
+	allAssigned: 'Everything assigned',
+	leftToAssign: (amount: string) => `Left to assign: ${amount}`,
+	splitOver: 'Split over several categories',
+	selection: 'Selection',
+
+	// Payments with the phone (WalletPayments.svelte)
+	phonePayment: 'Payment with the iPhone',
+	amountUnclear: (amount: string | number) => `Amount unclear: ${amount}`,
+	amountMissing: 'Amount missing',
+	otherCurrency: (amount: string | number) => `Other currency: ${amount}`,
+	dateUnclear: 'Date unclear',
+	accountOfCard: (card: string | number) => `Which account belongs to “${card}”?`,
+	maybeDouble: 'Possible duplicate',
+	hintAmount: 'Your iPhone did not send a clear amount. Enter it when you book the payment.',
+	hintCurrency: 'When you book it, enter the amount in euros that your bank charges.',
+	hintDate: 'Check the date when you book it.',
+	hintCard: 'Choose the account when you book it. The app remembers it for this card.',
+	hintDouble:
+		'There already is a payment with the same amount. Maybe the card was declined the first time, or you have already entered the payment.',
+	paymentDiscarded: 'Payment discarded',
+	checkPayments: 'Check payments',
+	checkPaymentsHint:
+		'These payments with your iPhone are not booked yet. Tap one to book or discard it.',
+
+	// Messages when a booking cannot be saved
+	splitMinimum: 'A split needs at least two parts.',
+	splitPositive: 'Each part must be greater than 0.',
+	splitSum: 'The parts do not add up to the total amount.',
+	accountNeeded: 'Please choose an account.',
+	targetNeeded: 'Please choose the target account.',
+	sameAccounts: 'Source and target account must be different.',
+	categoryGone: 'This category no longer exists.',
+	expenseCategoryNeeded: 'Please choose an expense category.',
+	incomeCategoryNeeded: 'Please choose an income category.',
+	invalid: 'Invalid transaction',
+	bookingMissing: 'Transaction not found.',
+	nameNeeded: 'Please choose a name.',
+	partIncomplete: 'Please enter a category and an amount for each part.',
+	invalidRequest: 'Invalid request.',
+
+	// List
+	duplicate: 'Duplicate',
+	notDeletableHere: 'This transaction cannot be deleted here.',
+	filterActive: (count: string | number) => `Filter (${count} active)`,
+	filter: 'Filter',
+	searchIn: 'Payee, note, category',
+	removeFilter: (label: string | number) => `Remove filter ${label}`,
+	nothingFound: 'Nothing found',
+	nothingFoundHint: 'No transactions match this search. Change the filter or reset it.',
+	resetFilter: 'Reset filter',
+	empty: 'No transactions yet',
+	emptyHint: 'Enter your first expense or income. It only takes a few seconds.',
+	add: 'Add transaction',
+	loadOlder: 'Load older transactions',
+	allAccounts: 'All accounts',
+	allCategories: 'All categories',
+	tag: 'Tag',
+	amountFrom: 'Amount from',
+	amountTo: 'Amount to',
+
+	// One booking
+	notFound: 'Transaction not found',
+	noTemplatePossible: 'This transaction cannot be turned into a template.',
+	template: 'Template',
+	belongsToTrade: 'This transaction belongs to a trade in the portfolio and is deleted there.',
+	saveAsTemplate: 'Save as template',
+	deleteBooking: 'Delete transaction',
+	correctionHint:
+		'This correction was created when you adjusted the balance. It counts neither as income nor as an expense. If it is wrong, you can delete it with “⋯”.',
+	changedInTrade: 'This transaction belongs to a trade in the portfolio and is changed there.',
+	toTrade: 'Go to the trade',
+	byStandingOrder: 'This transaction was created by a standing order.',
+	deleteCorrection: 'Delete correction',
+	deleteBookingAsk: 'Delete transaction?',
+	canBeUndone: 'You can undo this right afterwards.',
+	paid: (amount: string | number) => `Paid: ${amount}`,
+	duplicateBooking: 'Duplicate transaction',
+	bookPayment: 'Book payment',
+	accountFirst: 'Add an account first',
+	accountFirstHint:
+		'Every transaction belongs to an account. Add your first account, then you are ready to go.',
+	offlineStatus: 'Offline status',
+	offline: 'You are offline.',
+	offlineHint: 'You see what was loaded last and can enter new transactions.',
+	waiting: (count) =>
+		count === 1
+			? 'One transaction is waiting to be sent.'
+			: `${count} transactions are waiting to be sent.`,
+	yourCard: 'your card',
+	bookings: (count) => plural(count, 'transaction', 'transactions'),
+	search: 'Search'
+};

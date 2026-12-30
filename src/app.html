@@ -1,0 +1,54 @@
+<!doctype html>
+<html
+	lang="%app.language%"
+	data-language="%app.language%"
+	data-theme="%app.theme%"
+	data-privacy="%app.privacy%"
+	style="%app.accent%"
+>
+	<head>
+		<meta charset="utf-8" />
+		<meta
+			name="viewport"
+			content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover"
+		/>
+		<meta name="color-scheme" content="light dark" />
+		<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+		<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
+		<meta name="robots" content="noindex, nofollow" />
+		<meta name="format-detection" content="telephone=no" />
+		<meta name="apple-mobile-web-app-capable" content="yes" />
+		<meta name="mobile-web-app-capable" content="yes" />
+		<meta name="apple-mobile-web-app-title" content="Homefolio" />
+		<meta name="apple-mobile-web-app-status-bar-style" content="default" />
+		<link rel="manifest" href="/icons/%app.icon%/manifest.webmanifest?v=%app.icon-version%" />
+		<link
+			rel="icon"
+			href="/icons/%app.icon%/favicon.svg?v=%app.icon-version%"
+			type="image/svg+xml"
+		/>
+		<link
+			rel="apple-touch-icon"
+			href="/icons/%app.icon%/apple-touch-icon.png?v=%app.icon-version%"
+		/>
+		<style>
+			/* The right background from the very first moment, before the styles are loaded. */
+			html {
+				background: #fff;
+			}
+			html[data-theme='dark'] {
+				background: #000;
+				color-scheme: dark;
+			}
+			@media (prefers-color-scheme: dark) {
+				html:not([data-theme='light']) {
+					background: #000;
+				}
+			}
+		</style>
+		%sveltekit.head%
+	</head>
+	<body data-sveltekit-preload-data="hover">
+		<div style="display: contents">%sveltekit.body%</div>
+	</body>
+</html>

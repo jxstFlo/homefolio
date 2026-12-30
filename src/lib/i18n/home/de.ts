@@ -1,0 +1,40 @@
+export const de = {
+	in30Days: 'in 30 Tagen',
+	in6Months: 'in 6 Monaten',
+	onePayment: 'Eine Zahlung mit dem iPhone ist noch nicht gebucht.',
+	payments: (count: number) => `${count} Zahlungen mit dem iPhone sind noch nicht gebucht.`,
+	onePending: 'Eine fällige Buchung wartet auf deine Bestätigung.',
+	pending: (count: number) => `${count} fällige Buchungen warten auf deine Bestätigung.`,
+	promoUntil: (day: string, rate: string) => `bis ${day}, danach ${rate}`,
+	monthExpenses: 'Ausgaben im Monat',
+	recent: 'Zuletzt',
+	upcoming: 'Demnächst',
+
+	// Page
+	cancel: (name: string | number) => `${name} kündigen`,
+	sinceNewYear: 'seit Jahresbeginn',
+	inOneYear: 'in einem Jahr',
+	sinceStart: 'seit Beginn',
+	spent: 'ausgegeben',
+	stillEmpty: 'noch leer',
+	noBookings: 'Noch keine Buchungen – tipp auf das +.',
+	nothingDue: 'In den nächsten 7 Tagen wird nichts fällig.',
+	promoEnds: (account: string | number) => `${account}: Aktionszins endet`,
+	advanceTax: (year: string | number) => `Steuer auf Vorabpauschale ${year}`,
+	fromEstimated: (day: string) => `ab ${day}, geschätzt`,
+	termEnds: (account: string | number) => `${account}: Laufzeit endet`,
+	firstAccount: 'Leg dein erstes Konto an',
+	firstAccountHint:
+		'Trag dein Girokonto mit dem aktuellen Kontostand ein. Danach kannst du Buchungen erfassen und siehst hier dein Vermögen.',
+	withoutAdded: 'ohne neu hinzugekommene',
+	withoutRemoved: 'ohne herausgenommene',
+	netWorthCurve: 'Verlauf des Nettovermögens',
+	notices: 'Hinweise',
+	glance: 'Auf einen Blick',
+	edit: 'Übersicht bearbeiten',
+	areas: 'Bereiche',
+	areasHint:
+		'Am Griff ziehen, um die Reihenfolge zu ändern. Dein Vermögen mit der Kurve bleibt immer oben.',
+	budgets: 'Budgets auf der Übersicht',
+	budgetsHint: 'Die ausgewählten Budgets erscheinen als Ringe, fünf in einer Reihe.'
+};

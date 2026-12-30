@@ -1,0 +1,10 @@
+Fondsposition per,"22.Dez.2026"
+
+Emittententicker,Name,Sektor,Anlageklasse,Marktwert,Gewichtung (%),Nominalwert,Nominale,Kurs,Standort,Börse,Marktwährung
+"ALPH","ALPHA SOFTWARE","IT","Aktien","9.500.000.000,49","95,00","9.500.000.000,49","10.000,00","392,00","Vereinigte Staaten","Beispielbörse","USD"
+"GULF","GULF ENERGY PJSC","Materialien","Aktien","476.000.000,00","4,76","476.000.000,00","10.000,00","10,00","Ver. Arabische Emirate","Beispielbörse","AED"
+"BND1","SMALL A","Zyklische Konsumgüter ","Aktien","400.000,00","0,00","400.000,00","10.000,00","10,00","Korea","Beispielbörse","KRW"
+"BND2","SMALL B","Zyklische Konsumgüter ","Aktien","600.000,00","0,01","600.000,00","10.000,00","10,00","Korea","Beispielbörse","KRW"
+"USD","USD CASH","Barmittel & Derivate","Geldmarkt","23.000.000,00","0,23","23.000.000,00","23.000.000,00","100,00","-","-","USD"
+"FUTX","INDEX FUTURE MAR 27","Barmittel & Derivate","Futures","0,00","0,00","5.000.000,00","20,00","100,00","-","-","USD"
+
